@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Optimization Model | Ansuman Rath</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-slate-800 antialiased">
+
+  <!-- Dark Navigation -->
+  <nav class="bg-slate-900 flex justify-between items-center px-10 py-5 border-b border-slate-800">
+    <span class="font-bold text-lg tracking-wide text-white">ANSUMAN RATH</span>
+    <div class="space-x-6 text-sm text-slate-300">
+      <a href="index.html" class="hover:text-white">Home</a>
+      <a href="index.html#projects" class="text-white border-b-2 border-blue-500 pb-1">Projects</a>
+      <a href="#skills" class="hover:text-white">Skills</a>
+      <a href="#resume" class="hover:text-white">Resume</a>
+      <a href="#contact" class="hover:text-white">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-10 py-10">
+    
+    <!-- Breadcrumbs -->
+    <div class="text-xs text-slate-500 mb-6 font-medium">
+      <a href="index.html" class="hover:text-slate-800">Home</a> <span class="mx-2">></span> 
+      <a href="index.html#projects" class="hover:text-slate-800">Projects</a> <span class="mx-2">></span> 
+      <span class="text-slate-800">Portfolio Optimization Model</span>
+    </div>
+
+    <!-- Header Section -->
+    <div class="flex flex-col md:flex-row gap-10">
+      <div class="md:w-1/2">
+        <h1 class="text-3xl font-extrabold text-slate-900 mb-4">Portfolio Optimization Model</h1>
+        
+        <div class="flex gap-3 mb-6">
+          <span class="px-3 py-1 bg-green-100 text-green-800 font-semibold border border-green-200 rounded flex items-center text-xs">
+            <span class="mr-1">📊</span> Excel
+          </span>
+          <span class="px-3 py-1 bg-blue-50 text-blue-700 font-semibold border border-blue-100 rounded text-xs">
+            Portfolio Management
+          </span>
+        </div>
+
+        <p class="text-sm text-slate-600 leading-relaxed">
+          An advanced Excel-based portfolio optimization model designed to identify the optimal asset allocation that maximizes returns for a given level of risk using Mean-Variance Optimization.
+        </p>
+      </div>
+
+      <!-- Header Image/Thumbnail -->
+      <div class="md:w-1/2">
+        <img src="assets/images/portfolio-opt-dashboard.png" alt="Dashboard Preview" class="w-full rounded border border-slate-200 shadow-sm">
+      </div>
+    </div>
+
+    <!-- Details Section -->
+    <div class="flex flex-col md:flex-row gap-10 mt-16">
+      
+      <!-- Sidebar Menu -->
+      <div class="md:w-1/4 border-r border-slate-100 pr-6 hidden md:block">
+        <ul class="text-sm space-y-4 text-slate-500 font-medium">
+          <li class="text-blue-600 border-l-2 border-blue-600 pl-3">Overview</li>
+          <li class="pl-3 hover:text-slate-800 cursor-pointer">Key Features</li>
+          <li class="pl-3 hover:text-slate-800 cursor-pointer">Methodology</li>
+          <li class="pl-3 hover:text-slate-800 cursor-pointer">Model Structure</li>
+          <li class="pl-3 hover:text-slate-800 cursor-pointer">Results</li>
+          <li class="pl-3 hover:text-slate-800 cursor-pointer">How to Use</li>
+          <li class="pl-3 hover:text-slate-800 cursor-pointer">Files</li>
+        </ul>
+      </div>
+
+      <!-- Main Content Column -->
+      <div class="md:w-3/4">
+        
+        <h2 class="text-xl font-bold text-slate-900 mb-3">Overview</h2>
+        <p class="text-sm text-slate-600 mb-8 leading-relaxed">
+          This model helps in constructing an optimal portfolio by analyzing historical return, volatility, and correlation between assets. It calculates the efficient frontier and identifies the portfolio with the highest Sharpe Ratio.
+        </p>
+
+        <h2 class="text-xl font-bold text-slate-900 mb-4">Key Features</h2>
+        <ul class="text-sm text-slate-600 space-y-3 mb-12">
+          <li class="flex items-start"><span class="text-green-500 mr-2">✔</span> Automated data import with historical prices</li>
+          <li class="flex items-start"><span class="text-green-500 mr-2">✔</span> Return, volatility, and correlation analysis</li>
+          <li class="flex items-start"><span class="text-green-500 mr-2">✔</span> Efficient Frontier visualization</li>
+          <li class="flex items-start"><span class="text-green-500 mr-2">✔</span> Sharpe Ratio optimization</li>
+          <li class="flex items-start"><span class="text-green-500 mr-2">✔</span> Optimal portfolio allocation</li>
+          <li class="flex items-start"><span class="text-green-500 mr-2">✔</span> Interactive dashboard</li>
+        </ul>
+
+        <h2 class="text-xl font-bold text-slate-900 mb-4">Model Dashboard</h2>
+        <!-- Dashboard Image Placeholder -->
+        <div class="bg-slate-50 p-2 rounded-lg border border-slate-200 mb-12">
+          <img src="assets/images/portfolio-opt-full.png" alt="Full Interactive Dashboard" class="w-full rounded shadow-sm">
+        </div>
+
+        <!-- Downloads Section -->
+        <h2 class="text-xl font-bold text-slate-900 mb-2">Files & Downloads</h2>
+        <p class="text-xs text-slate-500 mb-4">Download the model and supporting documents.</p>
+        
+        <div class="flex gap-4">
+          <a href="assets/files/Portfolio_Optimization_Model.xlsx" class="px-5 py-2.5 bg-green-700 hover:bg-green-800 text-white rounded text-sm font-medium flex items-center shadow-sm">
+            <span class="mr-2">📊</span> Download Excel Model
+          </a>
+          <a href="assets/files/Methodology.pdf" class="px-5 py-2.5 border border-slate-300 hover:bg-slate-50 text-slate-700 rounded text-sm font-medium flex items-center shadow-sm">
+            <span class="mr-2">📄</span> View Methodology (PDF)
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
